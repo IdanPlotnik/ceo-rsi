@@ -1,0 +1,166 @@
+# CEO RSI
+
+In the AI era, everyone is the CEO of their domain. AI needs recursive self-improvement (RSI) on its journey to artificial general intelligence (AGI) and superintelligence (SI). We humans need RSI too, to become better versions of ourselves in the simulation we are living in. I hope this helps everyone become a better version of themselves, and helps humanity progress.
+
+Your domain is any outcome you can influence, from a child's reading practice to a product launch, within the limits of your authority.
+
+CEO RSI makes recursive self-improvement concrete. Improve one decision, then use what happens to improve how you learn. It acts as a candid thinking partner.
+
+**What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your assistant has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 90 days later.
+
+One Markdown file. No scripts. No network calls. Read it in two minutes before you install it.
+
+[![skills.sh](https://skills.sh/b/IdanPlotnik/ceo-rsi)](https://skills.sh/IdanPlotnik/ceo-rsi)
+
+## Try it in 30 seconds (no install)
+
+Paste this into any assistant that remembers you (Claude, ChatGPT, Gemini, Grok, with memory on):
+
+```text
+Based on everything you know about me, give me your candid assessment for 2027.
+Don't ask me anything.
+
+- First line: what evidence this rests on (memory, past chats, or this chat only)
+  and what it cannot see.
+- Lead with the one pattern most likely to cost me this year. Name one strength
+  worth keeping.
+- Up to three assumptions or blind spots, ranked by impact. For each: a specific
+  example, what you observed versus what you infer, the trade-off, a concrete
+  correction, and what would prove you wrong. Don't pad the list.
+- One change to make first, what to stop or delegate to make room, and a small
+  experiment for week one. Say what you expect to see by day 90 and what result
+  would change your advice.
+- No flattery, no personality labels, no scores, no rhetorical questions.
+  Ten rewrites of one idea count as one example. Leave health, money, family and
+  other people out unless I raised them for this.
+- End with a three-line share card with nothing private in it:
+  the verdict, the cost, week one.
+```
+
+That is the short version. The skill adds the 90-day follow-up, weekly reviews, guided mode and practice.
+
+## Install the full skill
+
+Any agent that supports Agent Skills (Claude Code, Cursor, Codex and others):
+
+```bash
+npx skills add IdanPlotnik/ceo-rsi
+```
+
+GitHub CLI (preview):
+
+```bash
+gh skill install IdanPlotnik/ceo-rsi
+```
+
+Claude app: download `ceo-rsi.zip` from the [latest release](https://github.com/IdanPlotnik/ceo-rsi/releases/latest) and upload it as a custom skill ([how](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
+
+Then say:
+
+```text
+Run CEO RSI on me.
+```
+
+## Make it sharper (optional)
+
+CEO RSI runs on whatever your assistant already knows. Connect a source and it can check what you say against what happened. Nothing here is required. If a source is missing, the review tells you what it could not see and carries on.
+
+The top five reflections that connectors unlock:
+
+| Connect | What it can show you |
+|---|---|
+| Calendar | **Priorities vs. hours.** What you say matters most, set against where your time went. |
+| Email and chat | **The queue behind you.** Decisions and approvals that waited on you, and how long they sat. |
+| Meeting notes | **Promises kept.** What you committed to in the room, and what happened next. |
+| Docs and trackers | **Plans vs. reality.** What you planned and predicted, set against what shipped. |
+| Several together | **Work that exists because of you.** Recurring meetings, replies and sign-offs someone else could own. |
+
+Also useful, depending on your domain: a CRM for forecast accuracy, or a code host for review queues.
+
+Sources are read only. By default it looks at the last 90 days plus your plans for the year, and it reports patterns, not other people's words.
+
+## What you get
+
+Illustrative output for a fictional product lead. Not a real person.
+
+> **Evidence.** Saved memory plus a few months of work chats, almost all about roadmap and hiring. Nothing on life outside work, so this covers your job, not your year.
+>
+> **My read.** You are the fastest reviewer on your team, and it has made you the queue. Three launches this year waited on your sign-off for details others could have decided. In 2027 that costs you the one thing only you can do: choosing what not to build. Keep the taste. Stop spending it on copy and pixel checks.
+>
+> **Blind spot 1: "If I review it, it ships better."** Observed: you rewrote the onboarding spec four times. That counts as one example, not four. Two other launches show the same wait. Inferred: the team has stopped deciding without you. What would weaken this: a launch that shipped on time without your review and needed no rework.
+>
+> **What I would change first.** Hand final sign-off on copy and visual polish to one named owner. Week one: pick the next small release and stay out of review. Proposal: by day 90, two releases ship without your sign-off and rework stays flat. If rework doubles, I am wrong about the team and you should take review back for that area.
+>
+> **2027 verdict** · You built a quality bar and then became it.
+>
+> **The cost** · Every decision waits for you, including the ones that matter.
+>
+> **Week one** · Ship one release you did not review.
+>
+> CEO RSI · recursive self-improvement for humans
+
+## Why not just use the viral prompt
+
+Harsher wording does not make a verdict truer. Evidence does.
+
+| The viral prompt | This skill |
+|---|---|
+| A verdict | A verdict plus the evidence it rests on and what it cannot see |
+| Only what the chat remembers | Your calendar, email and docs too, when you connect them |
+| Confident claims about who you are | Observation kept apart from inference |
+| Ten points, most of them filler | Up to three, ranked, never padded |
+| "Be brutal" | A specific example for every claim, and what would prove it wrong |
+| A list of advice | One change, one week-one experiment, one day-90 prediction |
+| Forgotten by Friday | A return visit that grades the prediction |
+
+## The loop
+
+`decide → predict → act → check → improve the check`
+
+That last step is the RSI part. On a return visit the skill does not only judge your experiment. It also asks what the review itself missed and replaces one weak question or measure.
+
+Day-90 verdicts: **Keep**, **Change**, **Drop**, **Untested**, **Inconclusive**.
+
+## Other modes
+
+| Say | You get |
+|---|---|
+| "Guide me through it" | One short question at a time, your interpretation first |
+| "Weekly review" | One incident, one lesson, one next move |
+| "I'm back, here is my note" | A verdict on the earlier prediction before anything new |
+| "Practice my next decision" | A rehearsal with one fact changed |
+| "Just the card" | The share card alone |
+
+## Privacy
+
+- The skill is instructions only. It runs no code and calls nothing.
+- It uses what your assistant already knows and any source you have connected, read only, and shares nothing outside the conversation.
+- It keeps health, personal finances, family and other people's private matters out of the review unless you bring them in.
+- Before you run it, look at what your assistant has saved about you and delete anything you do not want used.
+- It is not therapy and it is not a way to evaluate other people.
+
+## Share your card
+
+The card is written to carry nothing private. Read it once before you post anyway.
+
+Post it with **#CEORSI** and come back on day 90 with the verdict.
+
+## FAQ
+
+**I am not a CEO.** You run something: a team, a codebase, a household, a thesis. That is the domain.
+
+**It says it does not know me well enough.** Then it is working. It reports a thin evidence base instead of inventing one. Turn memory on, use the assistant for real work for a few weeks and run it again.
+
+**Does it work in a coding agent?** Yes, with a narrower lens. Without personal memory it reviews the domain in front of it, such as the project's history and open work, and says so.
+
+**Other languages?** It answers in the language you write in.
+
+**Will it roast me?** It will be direct. It will not be cruel, and it will not say anything it cannot tie to an example.
+
+## Contributing
+
+Pull requests are welcome for translations of this README, fictional sample outputs, and changes to the skill that come with a before and after run. Keep it to one file with no scripts.
+
+## License
+
+MIT
