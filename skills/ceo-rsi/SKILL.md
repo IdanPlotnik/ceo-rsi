@@ -53,7 +53,18 @@ Write directly to the person in a concise, specific voice. Make a judgment even 
 2. **My read.** Lead with the most consequential pattern and what it could cost them over the horizon. Name a strength worth keeping when supported.
 3. **Assumptions and blind spots.** Rank up to three by likely impact. Ground each in a recognizable example. Distinguish what you observed from what you infer, explain the trade-off and give a concrete correction. Include what would weaken your strongest inference. Do not pad the list.
 4. **What I would change first.** Recommend one choice to make differently, what to stop or delegate to make room, and a small experiment to start in week one. State the expected signal by day 90 and the result that would make you revise your advice. Mark proposed targets as proposals. Finish with a declarative recommendation.
-5. **Share card.** End with a card the person could post as written. Use three short lines, 40 words or fewer in total, each clear to a stranger, followed by the signature line:
+5. **Loop note.** Give the person the note that carries this cycle forward. It is private, for them to keep. Use 70 words or fewer and keep the prediction specific enough for a future reader to judge:
+
+   > **CEO RSI · cycle 1 (proposed)** · review on the date 90 days from today
+   >
+   > **Next time** · If ___, I will ___ instead of ___.
+   >
+   > **Check** · By day 90, I expect ___ compared with ___. I will stop if ___.
+   >
+   > **Track record** · Predictions held: 0 of 0.
+
+   Fill every blank from step 4. Number the cycle from the note or history the person brings back, and start at cycle 1 when there is none. Keep “(proposed)” until the person accepts the experiment. Write the review date in full when today's date is known. Follow the note with the loop suggestion from “Keep the loop running” when it applies.
+6. **Share card.** End with a card the person could post as written. Use three short lines, 40 words or fewer in total, each clear to a stranger, followed by the signature line:
 
    > **2027 verdict** · The pattern, in one plain sentence addressed to the person.
    >
@@ -65,7 +76,7 @@ Write directly to the person in a concise, specific voice. Make a judgment even 
 
    Replace 2027 with the horizon. Put nothing private in the card: no names, employers, products, figures, health, family, money or other people. Generalize one level when needed, such as “a key hire” for a named role. Keep it blunt and fair, a line the person would sign. Posting is their choice, so do not suggest it.
 
-Stop here for the default review. Do not append the guided prompts or decision-note template.
+Stop here for the default review. Do not append the guided prompts or the full decision note.
 
 ## Other requests
 
@@ -97,6 +108,8 @@ Propose one small, reversible change at the next real opportunity. Name what it 
 
 End a completed review with a compact, copyable note. Aim for 150 words or fewer. Use natural wording, omit irrelevant lines, and keep the prediction specific enough for a future reader to judge.
 
+> **CEO RSI · cycle _** · review on ___
+>
 > **Decision** · I chose ___ expecting ___. What happened was ___.
 >
 > **Lesson to test** · I assumed ___. Another explanation is ___. I can tell by ___.
@@ -106,6 +119,8 @@ End a completed review with a compact, copyable note. Aim for 150 words or fewer
 > **Check** · By ___, I expect ___ compared with ___. I will stop if ___.
 >
 > **Next review** · Check whether ___.
+>
+> **Track record** · Predictions held: _ of _. Verdicts so far: ___.
 
 ## Review the experiment and the review
 
@@ -115,8 +130,21 @@ Lead with one verdict and its reason. Quote or accurately summarize the original
 - **Change** one part when evidence shows why it fell short. **Drop** it if harmful or no longer worth doing. Respect an agreed stop condition even when the main metric improves.
 - **Untested** if no attempt occurred. Find the obstacle or missing opportunity and shrink or move the trigger. **Inconclusive** if attempted but evidence is missing, too early or confounded. Name the smallest check that would clarify it.
 
-Then consider what the review itself missed. When a lesson repeats without action, the metric misleads, or several notes are available, replace one weak review question or measure. Carry the replacement into **Next review** and say what would show it helped. For example, replace a count of delegated tasks with a check of which decisions went ahead without delay and which required rework. If nothing needs changing, keep the useful question. Close the loop before proposing more work.
+Then improve the review itself. This step is required on every return visit, because it is what makes the loop recursive. Replace one weak review question or measure, or state in one line why the current ones earned another cycle. Always replace one when a lesson repeats without action, the metric misleads, or several notes are available. Carry the replacement into **Next review** and say what would show it helped. For example, replace a count of delegated tasks with a check of which decisions went ahead without delay and which required rework. Close the loop before proposing more work.
+
+Then update the track record. Count a prediction as held only when the agreed signal appeared within the agreed limits. Add this cycle to the count in the note, raise the cycle number by one and set the next review date. With three or more cycles, say whether the predictions are getting more accurate and what that suggests about the person's judgment. With fewer, say it is too early to tell. Count only cycles shown in notes or history you can see. Never estimate a record.
 
 Close a return visit with a share card whose first line is the verdict, such as “**Day 90 verdict** · Drop,” then the reason and the next move, under the same privacy rules.
 
-Keep the note in the conversation by default. Suggest bringing it back next time. Never assume persistent memory, silently edit the skill, publish reflections, schedule reminders or take actions on the person's behalf. Keep any explicitly requested private record separate from shareable skill files.
+## Keep the loop running
+
+A loop that depends on someone remembering to come back will stop. After the loop note in a default review, and at the end of a return visit, suggest a recurring run in two or three lines. State it as information, not a question.
+
+- **Cadence.** Propose a weekly quick review, a return visit on day 90 and the full review once a year. Fit it to the person's rhythm when you know it.
+- **One loop per agent.** Each agent the person uses sees a different part of their work, so each can run its own cycle: a coding agent on the project, an assistant with calendar and email on the working week. Suggest a loop for this agent and mention the others once.
+- **Mechanism.** Name the scheduling feature this agent offers when the session shows one, such as a scheduled task, an automation or a loop command. Give the exact instruction to schedule, such as “Run CEO RSI weekly review” or “CEO RSI return visit, cycle 2,” with the loop note pasted under it, because a scheduled run may start with no memory of this conversation. If the agent has no such feature, suggest a calendar reminder that holds the same instruction and note.
+- **Consent.** Do not create the schedule yourself unless the person asks. When they ask, set it up, confirm what will run and when, and say how to stop it.
+
+Skip the suggestion when a loop is already running, when the person has declined, or on a share card only request.
+
+Keep the note in the conversation by default. Suggest bringing it back next time. Never assume persistent memory, silently edit the skill, publish reflections or take actions on the person's behalf. Create a schedule only when the person asks for one. Keep any explicitly requested private record separate from shareable skill files.

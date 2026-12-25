@@ -33,6 +33,8 @@ Don't ask me anything.
 - No flattery, no personality labels, no scores, no rhetorical questions.
   Ten rewrites of one idea count as one example. Leave health, money, family and
   other people out unless I raised them for this.
+- Then a short note for me to bring back in 90 days: cycle 1, the rule I am
+  testing, your prediction and what would make me stop.
 - End with a three-line share card with nothing private in it:
   the verdict, the cost, week one.
 ```
@@ -91,6 +93,16 @@ Illustrative output for a fictional product lead. Not a real person.
 >
 > **What I would change first.** Hand final sign-off on copy and visual polish to one named owner. Week one: pick the next small release and stay out of review. Proposal: by day 90, two releases ship without your sign-off and rework stays flat. If rework doubles, I am wrong about the team and you should take review back for that area.
 >
+> **CEO RSI · cycle 1 (proposed)** · review on March 25, 2027
+>
+> **Next time** · If a release is small, I will let its owner ship it instead of reviewing it myself.
+>
+> **Check** · By day 90, I expect two releases shipped without my sign-off and rework flat. I will stop if rework doubles.
+>
+> **Track record** · Predictions held: 0 of 0.
+>
+> Keep the loop running: schedule "Run CEO RSI weekly review" every week and "CEO RSI return visit, cycle 1" for March 25, with this note attached.
+>
 > **2027 verdict** · You built a quality bar and then became it.
 >
 > **The cost** · Every decision waits for you, including the ones that matter.
@@ -111,15 +123,25 @@ Harsher wording does not make a verdict truer. Evidence does.
 | Ten points, most of them filler | Up to three, ranked, never padded |
 | "Be brutal" | A specific example for every claim, and what would prove it wrong |
 | A list of advice | One change, one week-one experiment, one day-90 prediction |
-| Forgotten by Friday | A return visit that grades the prediction |
+| Forgotten by Friday | A numbered cycle, a note to bring back and a return visit that grades the prediction |
 
 ## The loop
 
 `decide → predict → act → check → improve the check`
 
-That last step is the RSI part. On a return visit the skill does not only judge your experiment. It also asks what the review itself missed and replaces one weak question or measure.
+That last step is the RSI part. Every review ends with a short note that carries the cycle forward: the cycle number, the rule you are testing, the prediction and a track record. Bring it back on day 90. The skill grades the prediction, then improves the review itself by replacing one weak question or measure, or saying why the current ones earned another cycle. Over several cycles the track record shows whether your predictions are getting more accurate. That is the human version of the improver getting better.
 
 Day-90 verdicts: **Keep**, **Change**, **Drop**, **Untested**, **Inconclusive**.
+
+### Keep the loop running
+
+A loop you have to remember will stop. After each review the skill suggests a recurring run and gives you the exact line to schedule:
+
+- every week: a quick review of one decision
+- on day 90: the return visit, with your note
+- once a year: the full review
+
+Set up one loop per agent you use, since each one sees a different part of your work. Use whatever your agent offers, such as a scheduled task, an automation or a loop command, or a calendar reminder if it has none. The skill never schedules anything unless you ask it to.
 
 ## Other modes
 
