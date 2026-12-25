@@ -1,3 +1,5 @@
+![CEO RSI: recursive self-improvement for humans. A four-step loop: review, change, check, improve.](assets/ceo-rsi.png)
+
 # CEO RSI
 
 In the AI era, everyone is the CEO of their domain. AI needs recursive self-improvement (RSI) on its journey to artificial general intelligence (AGI) and superintelligence (SI). We humans need RSI too, to become better versions of ourselves in the simulation we are living in. I hope this helps everyone become a better version of themselves, and helps humanity progress.
