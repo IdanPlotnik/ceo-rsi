@@ -137,11 +137,11 @@ Illustrative output for a fictional product lead. Not a real person.
 >
 > CEO RSI · recursive self-improvement for humans
 
-## Why not just use the viral prompt
+## Why not just use a prompt?
 
 Harsher wording does not make a verdict truer. Evidence does.
 
-| The viral prompt | This skill |
+| A one-off prompt | This skill |
 |---|---|
 | A verdict | A verdict plus the evidence it rests on and what it cannot see |
 | Only what the chat remembers | Your calendar, email and docs too, when you connect them |
