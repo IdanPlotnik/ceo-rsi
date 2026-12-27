@@ -70,7 +70,7 @@ Run CEO RSI on me.
 
 ## Make it sharper (optional)
 
-CEO RSI runs on whatever your assistant already knows. Connect a source and it can check what you say against what happened. Nothing here is required. If a source is missing, the review tells you what it could not see and carries on.
+CEO RSI runs on whatever your agent already knows. Connect a source and it can check what you say against what happened. Nothing here is required. If a source is missing, the review tells you what it could not see and carries on.
 
 The top five reflections that connectors unlock:
 
@@ -105,7 +105,6 @@ You can also point it at one capability or at a personal domain:
 
 ```text
 Run CEO RSI on my focus.
-Run CEO RSI on my fitness.
 ```
 
 ## What you get
@@ -128,7 +127,7 @@ Illustrative output for a fictional product lead. Not a real person.
 >
 > **Track record** · Predictions held: 0 of 0.
 >
-> Keep the loop running: schedule "Run CEO RSI weekly pulse" every week and "CEO RSI return visit, cycle 1" for January 24, with this note attached. Run it sooner if your assistant gets a new model.
+> Keep the loop running: schedule "Run CEO RSI weekly pulse" every week and "CEO RSI return visit, cycle 1" for January 24, with this note attached. Run it sooner if your agent gets a new model.
 >
 > **2027 verdict** · You built a quality bar and then became it.
 >
@@ -166,7 +165,7 @@ A loop you have to remember will stop. After each review the skill suggests a re
 
 - every week: a pulse on one decision, graded the next week
 - on day 30: the return visit, with your note
-- when your assistant gets a new model: the next cycle, early
+- when your agent gets a new model: the next cycle, early
 - once a year: the full review
 
 Why 30 days and not 90: the frontier labs now ship new models weeks apart, so a quarter is too slow a clock. If a result needs longer to show, such as a hire or a launch, the prediction names its own date.
@@ -187,9 +186,9 @@ Set up one loop per agent you use, since each one sees a different part of your 
 ## Privacy
 
 - The skill is instructions only. It runs no code and calls nothing.
-- It uses what your assistant already knows and any source you have connected, read only, and shares nothing outside the conversation.
-- The review can draw on anything your assistant knows about you, your personal life included.
-- Before you run it, look at what your assistant has saved about you and delete anything you do not want used.
+- It uses what your agent already knows and any source you have connected, read only, and shares nothing outside the conversation.
+- The review can draw on anything your agent knows about you, your personal life included.
+- Before you run it, look at what your agent has saved about you and delete anything you do not want used.
 - It is not therapy and it is not a way to evaluate other people.
 
 ## Share your card
@@ -202,7 +201,7 @@ Post it with **#CEORSI** and come back on day 30 with the verdict.
 
 **I am not a CEO.** You run something: a team, a codebase, a household, a thesis. That is the domain.
 
-**It says it does not know me well enough.** Then it is working. It reports a thin evidence base instead of inventing one. Turn memory on, use the assistant for real work for a few weeks and run it again.
+**It says it does not know me well enough.** Then it is working. It reports a thin evidence base instead of inventing one. Turn memory on, use the agent for real work for a few weeks and run it again.
 
 **Does it work in a coding agent?** Yes, with a narrower lens. Without personal memory it reviews the domain in front of it, such as the project's history and open work, and says so.
 
