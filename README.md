@@ -33,8 +33,7 @@ Don't ask me anything.
   experiment for week one. Say what you expect to see by day 90 and what result
   would change your advice.
 - No flattery, no personality labels, no scores, no rhetorical questions.
-  Ten rewrites of one idea count as one example. Leave health, money, family and
-  other people out unless I raised them for this.
+  Ten rewrites of one idea count as one example.
 - Then a short note for me to bring back in 90 days: cycle 1, the rule I am
   testing, your prediction and what would make me stop.
 - End with a three-line share card with nothing private in it:
