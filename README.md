@@ -8,7 +8,9 @@ Your domain is any outcome you can influence, from a child's reading practice to
 
 CEO RSI makes recursive self-improvement concrete. Improve one decision, then use what happens to improve how you learn. It acts as a candid thinking partner.
 
-**What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your assistant has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 90 days later.
+I believe the capabilities that carry you at work are personal ones first: trust, focus, helping others, original thinking, taking initiative, connecting with people, first-principles thinking with emotion, and never giving up. So CEO RSI looks at those too, through what you do and never through labels.
+
+**What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your assistant has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 30 days later.
 
 One Markdown file. No scripts. No network calls. Read it in two minutes before you install it.
 
@@ -26,21 +28,23 @@ Don't ask me anything.
   and what it cannot see.
 - Lead with the one pattern most likely to cost me this year. Name one strength
   worth keeping.
+- Name the personal capability that helps me most and the one to build (such as
+  trust, focus or initiative), each tied to something I did. No labels.
 - Up to three assumptions or blind spots, ranked by impact. For each: a specific
   example, what you observed versus what you infer, the trade-off, a concrete
   correction, and what would prove you wrong. Don't pad the list.
 - One change to make first, what to stop or delegate to make room, and a small
-  experiment for week one. Say what you expect to see by day 90 and what result
+  experiment for week one. Say what you expect to see by day 30 and what result
   would change your advice.
 - No flattery, no personality labels, no scores, no rhetorical questions.
   Ten rewrites of one idea count as one example.
-- Then a short note for me to bring back in 90 days: cycle 1, the rule I am
+- Then a short note for me to bring back in 30 days: cycle 1, the rule I am
   testing, your prediction and what would make me stop.
 - End with a three-line share card with nothing private in it:
   the verdict, the cost, week one.
 ```
 
-That is the short version. The skill adds the 90-day follow-up, weekly reviews, guided mode and practice.
+That is the short version. The skill adds the 30-day follow-up, the weekly pulse, guided mode and practice.
 
 ## Install the full skill
 
@@ -80,7 +84,29 @@ The top five reflections that connectors unlock:
 
 Also useful, depending on your domain: a CRM for forecast accuracy, or a code host for review queues.
 
-Sources are read only. By default it looks at the last 90 days plus your plans for the year, and it reports patterns, not other people's words.
+Sources are read only. By default it looks at the last 90 days on a first review, then the days since your last cycle, plus your plans for the year, and it reports patterns, not other people's words.
+
+## Personal capabilities
+
+Results at work rest on personal capabilities, so the review covers them as well as your decisions:
+
+- trust
+- focus
+- helping others
+- original thinking
+- taking initiative
+- connecting with people
+- first-principles thinking with emotion
+- never giving up
+
+You can name others. The skill treats each one as something you show in what you do, not as a personality type. It names the capability that helps you most and the one to build, ties each to a specific moment, and can turn your week-one experiment into a concrete practice for it. It gives no labels and no scores.
+
+You can also point it at one capability or at a personal domain:
+
+```text
+Run CEO RSI on my focus.
+Run CEO RSI on my fitness.
+```
 
 ## What you get
 
@@ -88,21 +114,21 @@ Illustrative output for a fictional product lead. Not a real person.
 
 > **Evidence.** Saved memory plus a few months of work chats, almost all about roadmap and hiring. Nothing on life outside work, so this covers your job, not your year.
 >
-> **My read.** You are the fastest reviewer on your team, and it has made you the queue. Three launches this year waited on your sign-off for details others could have decided. In 2027 that costs you the one thing only you can do: choosing what not to build. Keep the taste. Stop spending it on copy and pixel checks.
+> **My read.** You are the fastest reviewer on your team, and it has made you the queue. Three launches this year waited on your sign-off for details others could have decided. In 2027 that costs you the one thing only you can do: choosing what not to build. Keep the taste. Stop spending it on copy and pixel checks. The capability that helps you most is focus on quality. The one to build is trust: those launches waited because you did not trust others to decide.
 >
 > **Blind spot 1: "If I review it, it ships better."** Observed: you rewrote the onboarding spec four times. That counts as one example, not four. Two other launches show the same wait. Inferred: the team has stopped deciding without you. What would weaken this: a launch that shipped on time without your review and needed no rework.
 >
-> **What I would change first.** Hand final sign-off on copy and visual polish to one named owner. Week one: pick the next small release and stay out of review. Proposal: by day 90, two releases ship without your sign-off and rework stays flat. If rework doubles, I am wrong about the team and you should take review back for that area.
+> **What I would change first.** Hand final sign-off on copy and visual polish to one named owner. Week one: pick the next small release and stay out of review. Proposal: by day 30, the next two small releases ship without your sign-off and rework stays flat. If rework doubles, I am wrong about the team and you should take review back for that area.
 >
-> **CEO RSI · cycle 1 (proposed)** · review on March 25, 2027
+> **CEO RSI · cycle 1 (proposed)** · review on January 24, 2027
 >
 > **Next time** · If a release is small, I will let its owner ship it instead of reviewing it myself.
 >
-> **Check** · By day 90, I expect two releases shipped without my sign-off and rework flat. I will stop if rework doubles.
+> **Check** · By day 30, I expect two small releases shipped without my sign-off and rework flat. I will stop if rework doubles.
 >
 > **Track record** · Predictions held: 0 of 0.
 >
-> Keep the loop running: schedule "Run CEO RSI weekly review" every week and "CEO RSI return visit, cycle 1" for March 25, with this note attached.
+> Keep the loop running: schedule "Run CEO RSI weekly pulse" every week and "CEO RSI return visit, cycle 1" for January 24, with this note attached. Run it sooner if your assistant gets a new model.
 >
 > **2027 verdict** · You built a quality bar and then became it.
 >
@@ -123,24 +149,27 @@ Harsher wording does not make a verdict truer. Evidence does.
 | Confident claims about who you are | Observation kept apart from inference |
 | Ten points, most of them filler | Up to three, ranked, never padded |
 | "Be brutal" | A specific example for every claim, and what would prove it wrong |
-| A list of advice | One change, one week-one experiment, one day-90 prediction |
+| A list of advice | One change, one week-one experiment, one day-30 prediction |
 | Forgotten by Friday | A numbered cycle, a note to bring back and a return visit that grades the prediction |
 
 ## The loop
 
 `decide → predict → act → check → improve the check`
 
-That last step is the RSI part. Every review ends with a short note that carries the cycle forward: the cycle number, the rule you are testing, the prediction and a track record. Bring it back on day 90. The skill grades the prediction, then improves the review itself by replacing one weak question or measure, or saying why the current ones earned another cycle. Over several cycles the track record shows whether your predictions are getting more accurate. That is the human version of the improver getting better.
+That last step is the RSI part. Every review ends with a short note that carries the cycle forward: the cycle number, the rule you are testing, the prediction and a track record. Bring it back on day 30. The skill grades the prediction, then improves the review itself by replacing one weak question or measure, or saying why the current ones earned another cycle. Over several cycles the track record shows whether your predictions are getting more accurate. That is the human version of the improver getting better.
 
-Day-90 verdicts: **Keep**, **Change**, **Drop**, **Untested**, **Inconclusive**.
+Day-30 verdicts: **Keep**, **Change**, **Drop**, **Untested**, **Inconclusive**.
 
 ### Keep the loop running
 
 A loop you have to remember will stop. After each review the skill suggests a recurring run and gives you the exact line to schedule:
 
-- every week: a quick review of one decision
-- on day 90: the return visit, with your note
+- every week: a pulse on one decision, graded the next week
+- on day 30: the return visit, with your note
+- when your assistant gets a new model: the next cycle, early
 - once a year: the full review
+
+Why 30 days and not 90: the frontier labs now ship new models weeks apart, so a quarter is too slow a clock. If a result needs longer to show, such as a hire or a launch, the prediction names its own date.
 
 Set up one loop per agent you use, since each one sees a different part of your work. Use whatever your agent offers, such as a scheduled task, an automation or a loop command, or a calendar reminder if it has none. The skill never schedules anything unless you ask it to.
 
@@ -149,16 +178,17 @@ Set up one loop per agent you use, since each one sees a different part of your 
 | Say | You get |
 |---|---|
 | "Guide me through it" | One short question at a time, your interpretation first |
-| "Weekly review" | One incident, one lesson, one next move |
+| "Weekly pulse" | Last week's move graded, then one incident, one lesson, one next move |
 | "I'm back, here is my note" | A verdict on the earlier prediction before anything new |
 | "Practice my next decision" | A rehearsal with one fact changed |
 | "Just the card" | The share card alone |
+| "Run it on my focus" | The same loop on one capability or a personal domain |
 
 ## Privacy
 
 - The skill is instructions only. It runs no code and calls nothing.
 - It uses what your assistant already knows and any source you have connected, read only, and shares nothing outside the conversation.
-- It keeps health, personal finances, family and other people's private matters out of the review unless you bring them in.
+- The review can draw on anything your assistant knows about you, your personal life included.
 - Before you run it, look at what your assistant has saved about you and delete anything you do not want used.
 - It is not therapy and it is not a way to evaluate other people.
 
@@ -166,7 +196,7 @@ Set up one loop per agent you use, since each one sees a different part of your 
 
 The card is written to carry nothing private. Read it once before you post anyway.
 
-Post it with **#CEORSI** and come back on day 90 with the verdict.
+Post it with **#CEORSI** and come back on day 30 with the verdict.
 
 ## FAQ
 
