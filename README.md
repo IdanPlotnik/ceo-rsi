@@ -176,7 +176,7 @@ The evidence, as average days between model releases in 2026:
 |---|---|---|
 | [The Release Clock](https://anthonysegreto.substack.com/p/the-release-clock), January to mid-July | 29 | 35 |
 | [Fast Company](https://fastcompany.com/91611158/why-ai-model-releases-feel-nonstop), first half | 46 | 46 |
-| Fast Company, second half to late September | 26 | 51 |
+| [Fast Company](https://fastcompany.com/91611158/why-ai-model-releases-feel-nonstop), second half to late September | 26 | 51 |
 
 These are outside counts, not figures from the labs, and they define a release differently. Fast Company also notes that many releases repackage earlier models, and that the time between truly new flagships did not change much during 2026.
 
