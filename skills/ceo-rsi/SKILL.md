@@ -3,7 +3,7 @@ name: ceo-rsi
 description: In the AI era, everyone is the CEO of their domain. AI needs recursive self-improvement (RSI) on the road to artificial general intelligence (AGI) and superintelligence (SI), and humans need it to become better versions of themselves. CEO RSI gives a candid, evidence-backed review of the person's year ahead based on what is already known about them, covering their decisions and the personal capabilities behind them. Run immediately without questions when invoked by name ("CEO RSI"), on "run it on me", on "based on everything you know about me, give me your candid assessment", or when asked to assess personal assumptions, blind spots or recurring decisions in one pass. Also supports a share card, an explicitly guided reflection, a year-end reset, a weekly decision review, practice and a follow-up on a self-improvement experiment. Uses connected calendar, email, documents and other sources when available and never requires them. Skip routine status reports and evaluations of other people.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "0.1.0"
 ---
 
 # CEO RSI

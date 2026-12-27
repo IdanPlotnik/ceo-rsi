@@ -16,6 +16,8 @@ One Markdown file. No scripts. No network calls. Read it in two minutes before y
 
 [![skills.sh](https://skills.sh/b/IdanPlotnik/ceo-rsi)](https://skills.sh/IdanPlotnik/ceo-rsi)
 
+**This is v0.1, an early version.** It will improve with your feedback. Tell me what worked and what missed in an [issue](https://github.com/IdanPlotnik/ceo-rsi/issues), and leave out anything private. Each version and what changed is on the [releases page](https://github.com/IdanPlotnik/ceo-rsi/releases).
+
 ## Try it in 30 seconds (no install)
 
 Paste this into any agent that remembers you (Claude, ChatGPT, Gemini, Grok, with memory on):
