@@ -10,7 +10,7 @@ CEO RSI makes recursive self-improvement concrete. Improve one decision, then us
 
 I believe the capabilities that carry you at work are personal ones first: trust, focus, helping others, original thinking, taking initiative, connecting with people, first-principles thinking, and never giving up. So CEO RSI looks at those too, through what you do and never through labels.
 
-**What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your assistant has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 30 days later.
+**What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your agent has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 30 days later.
 
 One Markdown file. No scripts. No network calls. Read it in two minutes before you install it.
 
@@ -18,7 +18,7 @@ One Markdown file. No scripts. No network calls. Read it in two minutes before y
 
 ## Try it in 30 seconds (no install)
 
-Paste this into any assistant that remembers you (Claude, ChatGPT, Gemini, Grok, with memory on):
+Paste this into any agent that remembers you (Claude, ChatGPT, Gemini, Grok, with memory on):
 
 ```text
 Based on everything you know about me, give me your candid assessment for 2027.
