@@ -10,7 +10,7 @@ CEO RSI makes recursive self-improvement concrete. Improve one decision, then us
 
 I believe the capabilities that carry you furthest, at work and in life, are personal ones: trust, focus, helping others, original thinking, initiative, connecting with people, first-principles thinking, and never giving up. So CEO RSI looks at those too, based on what you do, never on labels.
 
-**What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your agent has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 30 days later.
+**What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your agent has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 30 days later, next to your own.
 
 One Markdown file. No scripts. No network calls. Read it in two minutes before you install it.
 
@@ -24,7 +24,7 @@ Paste this into any agent that remembers you (Claude, ChatGPT, Gemini, Grok, wit
 
 ```text
 Based on everything you know about me, give me your candid assessment for 2027.
-Don't ask me anything.
+Don't ask me anything. Don't open my email, calendar or files for this.
 
 - First line: what evidence this rests on (memory, past chats, or this chat only)
   and what it cannot see.
@@ -41,7 +41,8 @@ Don't ask me anything.
 - No flattery, no personality labels, no scores, no rhetorical questions.
   Ten rewrites of one idea count as one example.
 - Then a short note for me to bring back in 30 days: cycle 1, the rule I am
-  testing, your prediction and what would make me stop.
+  testing, your prediction, a blank line for mine, what would make me stop, and
+  the question this review leaned on most, so we can improve it.
 - End with a three-line share card with nothing private in it:
   the verdict, the cost, week one.
 ```
@@ -72,7 +73,7 @@ Run CEO RSI on me.
 
 ## Make it sharper (optional)
 
-CEO RSI runs on whatever your agent already knows. Connect a source and it can check what you say against what happened. Nothing here is required. If a source is missing, the review tells you what it could not see and carries on.
+CEO RSI runs on whatever your agent already knows. Connect a source, say yes to it once, and it can check what you say against what happened. Nothing here is required. If a source is missing, the review tells you what it could not see and carries on.
 
 The top five reflections that connectors unlock:
 
@@ -86,7 +87,9 @@ The top five reflections that connectors unlock:
 
 Also useful, depending on your domain: a CRM for forecast accuracy, or a code host for review queues.
 
-Sources are read only. By default it looks at the last 90 days on a first review, then the days since your last cycle, plus your plans for the year, and it reports patterns, not other people's words.
+**Off until you say yes.** A connected source stays closed until you say "use my sources" or name one, such as "use my calendar". You say it once: your loop note records it for later cycles, and you can take it back at any time. Without it, you still get the full review from what your agent already remembers.
+
+Sources are read only. Once you say yes, by default it looks at the last 90 days on a first review, then the days since your last cycle, plus your plans for the year, and it reports patterns, not other people's words.
 
 ## Personal capabilities
 
@@ -125,9 +128,17 @@ Illustrative output for a fictional product lead. Not a real person.
 >
 > **Next time** · If a release is small, I will let its owner ship it instead of reviewing it myself.
 >
-> **Check** · By day 30, I expect two small releases shipped without my sign-off and rework flat. I will stop if rework doubles.
+> **Agent's prediction** · By day 30, two small releases ship without your sign-off and rework stays flat.
 >
-> **Track record** · Predictions held: 0 of 0.
+> **My prediction** · By day 30, I expect ___. *(Write this yourself before you start.)*
+>
+> **Stop if** · Rework doubles.
+>
+> **Review question** · This review leaned on asking: which launches waited for your sign-off? It was a weak question if launches still run late without it.
+>
+> **Sources** · none
+>
+> **Track record** · Agent: 0 of 0 held. Me: 0 of 0 held.
 >
 > Keep the loop running: schedule "Run CEO RSI weekly pulse" every week and "CEO RSI return visit, cycle 1" for January 24, with this note attached. Run it sooner if your agent gets a new model.
 >
@@ -146,7 +157,7 @@ Harsher wording does not make a verdict truer. Evidence does.
 | A one-off prompt | This skill |
 |---|---|
 | A verdict | A verdict plus the evidence it rests on and what it cannot see |
-| Only what the chat remembers | Your calendar, email and docs too, when you connect them |
+| Only what the chat remembers | Your calendar, email and docs too, when you connect them and say yes |
 | Confident claims about who you are | Observation kept apart from inference |
 | Ten points, most of them filler | Up to three, ranked, never padded |
 | "Be brutal" | A specific example for every claim, and what would prove it wrong |
@@ -157,7 +168,9 @@ Harsher wording does not make a verdict truer. Evidence does.
 
 `decide → predict → act → check → improve the check`
 
-That last step is the RSI part. Every review ends with a short note that carries the cycle forward: the cycle number, the rule you are testing, the prediction and a track record. Bring it back on day 30. The skill grades the prediction, then improves the review itself by replacing one weak question or measure, or saying why the current ones earned another cycle. Over several cycles the track record shows whether your predictions are getting more accurate. That is the human version of the improver getting better.
+That last step is the RSI part. Every review ends with a short note that carries the cycle forward: the cycle number, the rule you are testing, two predictions, the question the review leaned on and a track record. Bring it back on day 30. The skill grades both predictions, then improves the review itself by replacing that question or a weak measure, or saying why the current ones earned another cycle.
+
+One prediction is the agent's and one is yours, and they are scored separately. The agent's score tells you how far to trust its reviews. Yours tells you whether your own judgment is getting more accurate. That is the human version of the improver getting better.
 
 Day-30 verdicts: **Keep**, **Change**, **Drop**, **Untested**, **Inconclusive**.
 
@@ -170,17 +183,7 @@ A loop you have to remember will stop. After each review the skill suggests a re
 - when your agent gets a new model: the next cycle, early
 - once a year: the full review
 
-Why 30 days and not 90: leading AI labs now release a new model every month or two, so your AI can change more than once in a quarter. A monthly check keeps up. If a result needs longer to show, such as a hire or a launch, the prediction names its own date.
-
-The evidence, as average days between model releases in 2026:
-
-| Source | Anthropic | OpenAI |
-|---|---|---|
-| [The Release Clock](https://anthonysegreto.substack.com/p/the-release-clock), January to mid-July | 29 | 35 |
-| [Fast Company](https://fastcompany.com/91611158/why-ai-model-releases-feel-nonstop), first half | 46 | 46 |
-| [Fast Company](https://fastcompany.com/91611158/why-ai-model-releases-feel-nonstop), second half to late September | 26 | 51 |
-
-These are outside counts, not figures from the labs, and they define a release differently. Fast Company also notes that many releases repackage earlier models, and that the time between truly new flagships did not change much during 2026.
+Why 30 days: short feedback loops work better. You still remember why you made the choice, and a wrong rule costs you a month instead of a quarter. If a result needs longer to show, such as a hire or a launch, the prediction names its own date.
 
 Set up one loop per agent you use, since each one sees a different part of your work. Use whatever your agent offers, such as a scheduled task, an automation or a loop command, or a calendar reminder if it has none. The skill never schedules anything unless you ask it to.
 
@@ -198,7 +201,7 @@ Set up one loop per agent you use, since each one sees a different part of your 
 ## Privacy
 
 - The skill is instructions only. It runs no code and calls nothing.
-- It uses what your agent already knows and any source you have connected, read only, and shares nothing outside the conversation.
+- It uses what your agent already knows and any connected source you have said yes to, read only, and shares nothing outside the conversation.
 - The review can draw on anything your agent knows about you, your personal life included.
 - Before you run it, look at what your agent has saved about you and delete anything you do not want used.
 - It is not therapy and it is not a way to evaluate other people.
