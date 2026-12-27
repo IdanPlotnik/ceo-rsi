@@ -8,7 +8,7 @@ Your domain is any outcome you can influence, from a child's reading practice to
 
 CEO RSI makes recursive self-improvement concrete. Improve one decision, then use what happens to improve how you learn. It acts as a candid thinking partner.
 
-I believe the capabilities that carry you at work are personal ones first: trust, focus, helping others, original thinking, taking initiative, connecting with people, first-principles thinking, and never giving up. So CEO RSI looks at those too, through what you do and never through labels.
+I believe the capabilities that carry you furthest, at work and in life, are personal ones: trust, focus, helping others, original thinking, initiative, connecting with people, first-principles thinking, and never giving up. So CEO RSI looks at those too, based on what you do, never on labels.
 
 **What it is.** The "based on everything you know about me" prompt, rebuilt so the verdict has to show its evidence. Your agent has months of notes on you. This skill makes it use them properly. One pass, no questions: a candid review of your year ahead, one change to make in week one, and a prediction it grades itself on 30 days later.
 
