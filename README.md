@@ -168,7 +168,17 @@ A loop you have to remember will stop. After each review the skill suggests a re
 - when your agent gets a new model: the next cycle, early
 - once a year: the full review
 
-Why 30 days and not 90: the frontier labs now ship new models weeks apart, so a quarter is too slow a clock. If a result needs longer to show, such as a hire or a launch, the prediction names its own date.
+Why 30 days and not 90: leading AI labs now release a new model every month or two, so your AI can change more than once in a quarter. A monthly check keeps up. If a result needs longer to show, such as a hire or a launch, the prediction names its own date.
+
+The evidence, as average days between model releases in 2026:
+
+| Source | Anthropic | OpenAI |
+|---|---|---|
+| [The Release Clock](https://anthonysegreto.substack.com/p/the-release-clock), January to mid-July | 29 | 35 |
+| [Fast Company](https://fastcompany.com/91611158/why-ai-model-releases-feel-nonstop), first half | 46 | 46 |
+| Fast Company, second half to late September | 26 | 51 |
+
+These are outside counts, not figures from the labs, and they define a release differently. Fast Company also notes that many releases repackage earlier models, and that the time between truly new flagships did not change much during 2026.
 
 Set up one loop per agent you use, since each one sees a different part of your work. Use whatever your agent offers, such as a scheduled task, an automation or a loop command, or a calendar reminder if it has none. The skill never schedules anything unless you ask it to.
 
