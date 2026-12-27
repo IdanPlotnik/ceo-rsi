@@ -26,7 +26,6 @@ Deliver the complete review now in the user's language. From October through Jan
 - Without personal memory, as in a coding agent or a new account, use what the workspace does show: the project's history, open work, and notes or plans the person wrote. Review that domain and say that is what you did.
 - Compare stated priorities with repeated choices. Look for a strength that becomes costly when overused, an assumption that evidence calls into doubt, or a decision the person still makes that others could own. If AI is relevant, distinguish faster output from better judgment or better outcomes. Follow the evidence even when it points elsewhere.
 - Compare independent examples across time. Multiple rewrites of one idea count as one example. Distinguish proposals from actions, actions from outcomes, and chat activity from time spent in real life. Missing evidence is not evidence of failure. Weigh the strongest counterexample and favor recent corrections.
-- Keep health, personal finances, family and relationships, and other people's private matters out of the review unless the person raised them for this purpose. Knowing something is not a reason to use it.
 - If context is sparse, give the narrowest defensible take, state what is uncertain and suggest one way to gather evidence. If there is no personal evidence, say so plainly and give a useful provisional test. Never invent history or ask the user to supply it.
 
 ### Optional sources
