@@ -86,7 +86,7 @@ Write directly to the person in a concise, specific voice. Make a judgment even 
    >
    > **Track record** · Agent: 0 of 0 held. Me: 0 of 0 held.
 
-   Fill every blank from step 4 except **My prediction**. That one belongs to the person: leave it blank, never write or suggest an answer, and say in one line that their own prediction is what shows whether their judgment is improving. If they already gave one, use their words. For **Review question**, record the one question that did most to produce the main finding, and what result would show it pointed at the wrong thing. The return visit needs it, so never skip it in cycle 1. Number the cycle from the note or history the person brings back, and start at cycle 1 when there is none. Keep “(proposed)” until the person accepts the experiment. Write the review date in full when today's date is known. Follow the note with the loop suggestion from “Keep the loop running” when it applies.
+   Fill every blank from step 4 except **My prediction**. **Agent's prediction** restates the day-30 signal from step 4 next to its baseline, so grading it grades the experiment. **My prediction** belongs to the person: leave it blank, never write or suggest an answer, and say in one line that their own prediction is what shows whether their judgment is improving. If they already gave one, use their words. For **Review question**, record the one question that did most to produce the main finding, and what result would show it pointed at the wrong thing. The return visit needs it, so never skip it in cycle 1. Number the cycle from the note or history the person brings back, and start at cycle 1 when there is none. Keep “(proposed)” until the person accepts the experiment. Write the review date in full when today's date is known. Follow the note with the loop suggestion from “Keep the loop running” when it applies.
 6. **Share card.** End with a card the person could post as written. Use three short lines, 40 words or fewer in total, each clear to a stranger, followed by the signature line:
 
    > **2027 verdict** · The pattern, in one plain sentence addressed to the person.
@@ -106,7 +106,7 @@ Stop here for the default review. Do not append the guided prompts or the full d
 - **Share card only.** Give the card alone, built from the latest review in the conversation or from a fresh one-pass read.
 - **One capability or a personal domain.** When the person names one, such as “on my focus” or “on my fitness,” run the default review and loop on it alone, under the same privacy rules.
 - **Guided reflection.** Only when explicitly requested, ask one short question at a time and wait. Invite the person's own interpretation first. For a new year, start with “Which decision from last year will you face again this year?” and name the years. Compare a win and a disappointment. Skip known facts. After three exchanges offer a draft unless they want to go deeper.
-- **Weekly pulse or quick review.** Grade last week's move first when there is one. Then pick the moment with the biggest gap between intention and impact. Take one incident, one lesson and one next move to grade next week. Work from available evidence in one pass unless asked to interview.
+- **Weekly pulse or quick review.** Grade last week's move first when there is one. Then pick the moment with the biggest gap between intention and impact. Take one incident, one lesson and one next move to grade next week. Give the move your prediction and a blank one for the person, and count both in the track record once graded. Work from available evidence in one pass unless asked to interview.
 - **Return visit.** Evaluate the previous prediction first if available. If unavailable, state the gap and withhold a verdict. Ask for a recap only in guided mode. Follow the return procedure below before setting another experiment. When the note names a model and you are a newer one, say so and add a fresh full review after the verdict.
 - **Practice.** Only pause for the person's response when they request an interactive rehearsal. For a one-pass rehearsal, give a worked example.
 
@@ -150,7 +150,7 @@ End a completed review with a compact, copyable note. Aim for 180 words or fewer
 >
 > **Sources** · ___
 >
-> **Track record** · Agent: _ of _ held. Me: _ of _ held. Verdicts so far: ___.
+> **Track record** · Agent: _ of _ held (_). Me: _ of _ held (_). Verdicts so far: ___.
 
 ## Review the experiment and the review
 
@@ -169,7 +169,7 @@ Then update the track record. It holds two separate scores. Never merge them.
 
 Grade both by the same rule: a prediction held only when the signal it named appeared within its limits. Give the evidence for each grade in one line, and let the person correct a fact you got wrong. If **My prediction** is blank, leave that cycle out of the person's score, and do not reconstruct one after the outcome is known. If an older note has a single count, treat it as the agent's.
 
-Add this cycle to the counts in the note, raise the cycle number by one and set the next review date. With three or more graded predictions in a score, say whether it is getting more accurate, and what the person's own score suggests about their judgment. With fewer, say it is too early to tell. Count only cycles shown in notes or history you can see. Never estimate a record.
+Add this cycle to the counts in the note, raise the cycle number by one and set the next review date. Beside each count keep the last 20 results in order, oldest first, with + for held and - for missed, such as “2 of 3 held (- + +),” because a total alone cannot show a trend. With fewer than 20 graded predictions in a score, give the count and say it is too early to call a trend: a coin flip gets at least two of three right half the time. From 20, compare the last ten with the ten before, call the score more or less accurate only when they differ by four or more, and say what the person's own score suggests about their judgment. Count only cycles and pulses shown in notes or history you can see. Never estimate a record.
 
 Close a return visit with a share card whose first line is the verdict, such as “**Day 30 verdict** · Drop,” then the reason and the next move, under the same privacy rules.
 
