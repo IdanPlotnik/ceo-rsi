@@ -128,7 +128,7 @@ Illustrative output for a fictional product lead. Not a real person.
 >
 > **Next time** · If a release is small, I will let its owner ship it instead of reviewing it myself.
 >
-> **Agent's prediction** · By day 30, two small releases ship without your sign-off and rework stays flat.
+> **Agent's prediction** · By day 30, two small releases ship without your sign-off, compared with none of the last three, and rework stays at or below those three.
 >
 > **My prediction** · By day 30, I expect ___. *(Write this yourself before you start.)*
 >
@@ -170,7 +170,7 @@ Harsher wording does not make a verdict truer. Evidence does.
 
 That last step is the RSI part. Every review ends with a short note that carries the cycle forward: the cycle number, the rule you are testing, two predictions, the question the review leaned on and a track record. Bring it back on day 30. The skill grades both predictions, then improves the review itself by replacing that question or a weak measure, or saying why the current ones earned another cycle.
 
-One prediction is the agent's and one is yours, and they are scored separately. The agent's score tells you how far to trust its reviews. Yours tells you whether your own judgment is getting more accurate. That is the human version of the improver getting better.
+One prediction is the agent's and one is yours, and they are scored separately. The agent's score tells you how far to trust its reviews. Yours tells you whether your own judgment is getting more accurate. Either score needs about 20 graded predictions before it can show a trend. Weekly pulses count, so that takes about four months instead of 20. That is the human version of the improver getting better.
 
 Day-30 verdicts: **Keep**, **Change**, **Drop**, **Untested**, **Inconclusive**.
 
@@ -192,7 +192,7 @@ Set up one loop per agent you use, since each one sees a different part of your 
 | Say | You get |
 |---|---|
 | "Guide me through it" | One short question at a time, your interpretation first |
-| "Weekly pulse" | Last week's move graded, then one incident, one lesson, one next move |
+| "Weekly pulse" | Last week's move graded, then one incident, one lesson, one next move with two predictions |
 | "I'm back, here is my note" | A verdict on the earlier prediction before anything new |
 | "Practice my next decision" | A rehearsal with one fact changed |
 | "Just the card" | The share card alone |
